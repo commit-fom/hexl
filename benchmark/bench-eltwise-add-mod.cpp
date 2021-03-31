@@ -32,7 +32,7 @@ static void BM_EltwiseAddModInPlace(benchmark::State& state) {  //  NOLINT
 
 BENCHMARK(BM_EltwiseAddModInPlace)
     ->Unit(benchmark::kMicrosecond)
-    ->MinTime(2.0)
+    ->MinTime(1.0)
     ->Args({1024})
     ->Args({4096})
     ->Args({16384});
@@ -56,7 +56,7 @@ static void BM_EltwiseAddModCopy(benchmark::State& state) {  //  NOLINT
 
 BENCHMARK(BM_EltwiseAddModCopy)
     ->Unit(benchmark::kMicrosecond)
-    ->MinTime(2.0)
+    ->MinTime(1.0)
     ->Args({1024})
     ->Args({4096})
     ->Args({16384});
@@ -80,7 +80,7 @@ static void BM_EltwiseAddModNative(benchmark::State& state) {  //  NOLINT
 
 BENCHMARK(BM_EltwiseAddModNative)
     ->Unit(benchmark::kMicrosecond)
-    ->MinTime(3.0)
+    ->MinTime(1.0)
     ->Args({1024})
     ->Args({4096})
     ->Args({16384});
@@ -105,7 +105,7 @@ static void BM_EltwiseAddModAVX512(benchmark::State& state) {  //  NOLINT
 
 BENCHMARK(BM_EltwiseAddModAVX512)
     ->Unit(benchmark::kMicrosecond)
-    ->MinTime(3.0)
+    ->MinTime(1.0)
     ->Args({1024})
     ->Args({4096})
     ->Args({16384});
