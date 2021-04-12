@@ -88,7 +88,7 @@ BENCHMARK(BM_EltwiseReduceModNative)
 
 //=================================================================
 
-#ifdef LATTICE_HAS_AVX512DQ
+#ifdef HEXL_HAS_AVX512DQ
 // state[0] is the degree
 static void BM_EltwiseReduceModAVX512(benchmark::State& state) {  //  NOLINT
   size_t input_size = state.range(0);
